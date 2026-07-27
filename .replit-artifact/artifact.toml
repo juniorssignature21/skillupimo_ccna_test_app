@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "CCNA Mock Exam"
+version = "1.0.0"
+id = "artifacts/ccna-exam"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25823
+
+[services.development]
+run = "pnpm --filter @workspace/ccna-exam run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ccna-exam", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ccna-exam/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25823"
+BASE_PATH = "/"
