@@ -25,7 +25,7 @@ export default function Home() {
             CCNA Mock Exam
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-            80 Questions — Cisco Certification Style. Prepare under real exam conditions.
+            70 Questions — Cisco Certification Style. Prepare under real exam conditions.
           </p>
         </div>
 
